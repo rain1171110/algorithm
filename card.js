@@ -48,7 +48,11 @@ for (let i = 0; i < n; i++) {
     console.log("Three Card");
   } else if (hand[0] === hand[1] && hand[2] === hand[3]) {
     console.log("Two Pair");
-  } else if (hand[0] === hand[1] || hand[2] === hand[3]) {
+  } else if (
+    hand[0] === hand[1] ||
+    hand[1] === hand[2] ||
+    hand[2] === hand[3]
+  ) {
     console.log("One Pair");
   } else {
     console.log("No Pair");
