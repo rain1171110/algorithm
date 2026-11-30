@@ -51,12 +51,14 @@ const input = fs.readFileSync(0, "utf-8").trim().split(/\s+/);
 
 const n = Number(input[0]);
 let count = 0;
+let total = 0;
 
 for (let i = 0; i < n; i++) {
   let num = Number(input[i + 1]);
 
   if (num % 2 === 0) {
     count++;
+    total = total + num;
   }
 }
-console.log(count);
+console.log(count,total);
