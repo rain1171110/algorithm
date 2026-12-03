@@ -38,14 +38,14 @@ const input = fs.readFileSync(0, "utf-8").trim().split(/\s+/);
 const n = Number(input[0]);
 
 for (let i = 0; i < n; i++) {
-  let buy = input[i + 1];
-  if (100000 <= Number(buy)) {
+  let buyNum = Number(input[i + 1]);
+  if (100000 <= buyNum) {
     console.log("Platinum");
-  } else if (50000 <= Number(buy) && Number(buy) < 100000) {
+  } else if (50000 <= buyNum && buyNum < 100000) {
     console.log("Gold");
-  } else if (10000 <= Number(buy) && Number(buy) < 50000) {
+  } else if (10000 <= buyNum && buyNum < 50000) {
     console.log("Silver");
-  } else if (1000 <= Number(buy) && Number(buy) < 10000) {
+  } else if (1000 <= buyNum && buyNum < 10000) {
     console.log("Bronze");
   } else {
     console.log("Normal");
