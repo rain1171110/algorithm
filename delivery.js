@@ -62,7 +62,7 @@
 // === ここから実装してください ===
 
 const fs = require("fs");
-const input = fs.readSyncFile(0, "utf-8").trim().split(/\s+/);
+const input = fs.readFileSync(0, "utf-8").trim().split(/\s+/);
 
 const n = Number(input[0]);
 
