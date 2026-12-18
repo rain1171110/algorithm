@@ -62,19 +62,32 @@
 // === ここから実装してください ===
 
 const fs = require("fs");
-const input = fs.readFileSync(0, "utf-8").trim().split(/\s+/);
+const input = fs.readFileSync(0, "utf-8").trim().split("\n");
 
 const n = Number(input[0]);
 
-for (let i = 0; i <= n; i++) {
-  let buy = Number(input[i + 1]);
+for (let i = 0; i < n; i++) {
+  const line = input[i + 1].split(" ");
+  let fee = 0;
+  let buy = Number(line[0]);
   if (10000 <= buy) {
-    console.log(0);
+    fee = 0;
   } else if (5000 <= buy && 10000 > buy) {
-    console.log(500);
+    fee = 500;
   } else if (3000 <= buy && 5000 > buy) {
-    console.log(800);
+    fee = 800;
   } else {
-    console.log(1000);
+    fee = 1000;
   }
+
+  let area = Number(line[1]);
+  if (area === 1) {
+    fee = fee + 500;
+  }
+  let status = Number(line[2]);
+  if (status === 1 && 5000 <= buy) {
+    fee = Math.floor(fee / 2);
+  }
+
+  console.log(fee);
 }
