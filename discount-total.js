@@ -41,7 +41,6 @@ let totalDiscount = 0;
 
 for (let i = 0; i < n; i++) {
   const line = input[i + 1].split(" ");
-  let fee = 0;
   let feeBeforeDiscount = 0;
   let feeAfterDiscount = 0;
   let stay = Number(line[0]);
